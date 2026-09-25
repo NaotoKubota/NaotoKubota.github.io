@@ -7,7 +7,10 @@ permalink: /publications/
 classes: wide
 ---
 
-## Under review
+## Under submission
+
+1. ???<br>
+**Naoto Kubota**, XXX.<br>
 
 1. ???<br>
 XXX, **Naoto Kubota**, XXX, XXX, XXX, XXX.<br>
