@@ -13,12 +13,13 @@ classes: wide
 **Naoto Kubota**, XXX.<br>
 
 1. ???<br>
-XXX, **Naoto Kubota**, XXX, XXX, XXX, XXX.<br>
-
-1. ???<br>
 XXX, XXX, **Naoto Kubota**, XXX, XXX, XXX, XXX.<br>
 
 ## Published
+
+1. [Embryonic gliogenic progenitors retain glial fate despite extensive splicing remodeling after PTBP1 loss](https://www.frontiersin.org/journals/molecular-neuroscience/articles/10.3389/fnmol.2026.1999861/full)<br>
+David Nikom, **Naoto Kubota**, Sreenidhi Surineni, Ayden Arient, Keon Khosravi, Sika Zheng.<br>
+_**Front. Mol. Neurosci.**_ 19:1999861. doi: 10.3389/fnmol.2026.1999861.
 
 1. [Development of a robust method to derive human trophoblast stem cells from late-gestation placentas and its application to preeclampsia](https://www.pnas.org/doi/10.1073/pnas.2537884123)<br>
 Akira Oike<sup>#</sup>, Eri H. Kobayashi<sup>#</sup>, Yasuhiro Yamamoto<sup>#</sup>, Hirotaka Hamada, Sota Takahashi, Takanori Shimizu, Akane Kitamura, Asato Sekiya, Norio Kobayashi, Shun Shibata, Shun Endo, Tetsuya Sato, **Naoto Kubota**, Chie Kikutake, Mikita Suyama, Takahiro Arima, Hiroaki Okae. (<sup>#</sup>Equal contribution)<br>
