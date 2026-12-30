@@ -7,26 +7,29 @@ permalink: /publications/
 classes: wide
 ---
 
+<sup>#</sup> Equal contribution
+
 ## Under submission
 
 1. ???<br>
 **Naoto Kubota**, XXX.<br>
 
-1. ???<br>
-XXX, XXX, **Naoto Kubota**, XXX, XXX, XXX, XXX.<br>
-
 ## Published
+
+1. [Postnatal development and spatial organization of submucosal ganglia in the rat ascending colon](https://anatomypubs.onlinelibrary.wiley.com/doi/abs/10.1002/dvdy.70220)<br>
+Rinako Morishita<sup>#</sup>, Kento Yoshida<sup>#</sup>, **Naoto Kubota**, Sika Zheng, Toshifumi Yokoyama, Nobuhiko Hoshi, Youhei Mantani.<br>
+_**Dev. Dyn.**_ Published online December 26, 2026. doi: 10.1002/dvdy.70220.
 
 1. [Embryonic gliogenic progenitors retain glial fate despite extensive splicing remodeling after PTBP1 loss](https://www.frontiersin.org/journals/molecular-neuroscience/articles/10.3389/fnmol.2026.1999861/full)<br>
 David Nikom, **Naoto Kubota**, Sreenidhi Surineni, Ayden Arient, Keon Khosravi, Sika Zheng.<br>
 _**Front. Mol. Neurosci.**_ 19:1999861. doi: 10.3389/fnmol.2026.1999861.
 
 1. [Development of a robust method to derive human trophoblast stem cells from late-gestation placentas and its application to preeclampsia](https://www.pnas.org/doi/10.1073/pnas.2537884123)<br>
-Akira Oike<sup>#</sup>, Eri H. Kobayashi<sup>#</sup>, Yasuhiro Yamamoto<sup>#</sup>, Hirotaka Hamada, Sota Takahashi, Takanori Shimizu, Akane Kitamura, Asato Sekiya, Norio Kobayashi, Shun Shibata, Shun Endo, Tetsuya Sato, **Naoto Kubota**, Chie Kikutake, Mikita Suyama, Takahiro Arima, Hiroaki Okae. (<sup>#</sup>Equal contribution)<br>
+Akira Oike<sup>#</sup>, Eri H. Kobayashi<sup>#</sup>, Yasuhiro Yamamoto<sup>#</sup>, Hirotaka Hamada, Sota Takahashi, Takanori Shimizu, Akane Kitamura, Asato Sekiya, Norio Kobayashi, Shun Shibata, Shun Endo, Tetsuya Sato, **Naoto Kubota**, Chie Kikutake, Mikita Suyama, Takahiro Arima, Hiroaki Okae.<br>
 _**Proc. Natl. Acad. Sci. U. S. A.**_ 123(24), e2537884123, 2026.
 
 1. [Nonsense-mediated mRNA decay orchestrates neuronal migration and cortical lamination while modulating Reelin and ciliary gene regulatory networks](https://www.cell.com/cell-reports/fulltext/S2211-1247(26)00105-1)<br>
-Lin Lin<sup>#</sup>, **Naoto Kubota**<sup>#</sup>, Yi-Li Lam, Michelle Mingxue Song, Min Zhang, Sika Zheng. (<sup>#</sup>Equal contribution)<br>
+Lin Lin<sup>#</sup>, **Naoto Kubota**<sup>#</sup>, Yi-Li Lam, Michelle Mingxue Song, Min Zhang, Sika Zheng.<br>
 _**Cell reports**_ 45(3), 117027, 2026.
 
 	* We have demonstrated that **loss of UPF2**, a core factor of nonsense-mediated mRNA decay (NMD) machinery, **delays neuronal migration** and disrupts cortical lamination. My transcriptomic analyses revealed that NMD regulates Reelin signaling, microtubule dynamics, and ciliary gene networks.
@@ -38,7 +41,7 @@ Asaka Shimada, **Naoto Kubota**, Sika Zheng, Rinako Morishita, Toshifumi Yokoyam
 _**Cell Tissue Res.**_ 402, 97–108, 2025.
 
 1. [PTBP1 depletion in mature astrocytes reveals distinct splicing alterations without neuronal features](https://doi.org/10.7554/eLife.107683)<br>
-Min Zhang<sup>#</sup>, **Naoto Kubota**<sup>#</sup>, David Nikom<sup>#</sup>, Ayden Arient, Sika Zheng. (<sup>#</sup>Equal contribution)<br>
+Min Zhang<sup>#</sup>, **Naoto Kubota**<sup>#</sup>, David Nikom<sup>#</sup>, Ayden Arient, Sika Zheng.<br>
 _**eLife**_ 14:RP107683, 2025.
 
 	* We investigated the effects of PTBP1 depletion in mature astrocytes and found that it induces distinct splicing alterations without inducing neuronal features, supporting a model that **PTBP1 may not be a key regulator of astrocyte-to-neuron conversion.**
@@ -58,7 +61,7 @@ Lin Lin, **Naoto Kubota**, Nanaka Kaneshiro, Sika Zheng.<br>
 _**Mol. Cell**_ 84(11), 2014-2016, 2024.
 
 1. [Epistatic interactions between NMD and TRP53 control progenitor cell maintenance and brain size](https://www.sciencedirect.com/science/article/pii/S0896627324002447)<br>
-Lin Lin<sup>#</sup>, Jingrong Zhao<sup>#</sup>, **Naoto Kubota**, Zhelin Li, Yi-Li Lam, Lauren P. Nguyen, Lu Yang, Sheela P. Pokharel, Steven M. Blue, Brian A. Yee, Renee Chen, Gene W. Yeo, Chun-Wei Chen, Liang Chen, Sika Zheng. (<sup>#</sup>Equal contribution)<br>
+Lin Lin<sup>#</sup>, Jingrong Zhao<sup>#</sup>, **Naoto Kubota**, Zhelin Li, Yi-Li Lam, Lauren P. Nguyen, Lu Yang, Sheela P. Pokharel, Steven M. Blue, Brian A. Yee, Renee Chen, Gene W. Yeo, Chun-Wei Chen, Liang Chen, Sika Zheng.<br>
 _**Neuron**_ 112(13), 2157–2176.e12. 2024.
 
 1. [Diurnal changes in bacterial settlement on the Peyer’s patch and surrounding mucosa in the rat ileum and its effect against the intestinal immune system](https://link.springer.com/article/10.1007/s00441-023-03772-8)<br>
