@@ -18,7 +18,7 @@ classes: wide
 
 1. [Postnatal development and spatial organization of submucosal ganglia in the rat ascending colon](https://anatomypubs.onlinelibrary.wiley.com/doi/abs/10.1002/dvdy.70220)<br>
 Rinako Morishita<sup>#</sup>, Kento Yoshida<sup>#</sup>, **Naoto Kubota**, Sika Zheng, Toshifumi Yokoyama, Nobuhiko Hoshi, Youhei Mantani.<br>
-_**Dev. Dyn.**_ Published online December 26, 2026. doi: 10.1002/dvdy.70220.
+_**Dev. Dyn.**_ 2026; 1-11. doi: 10.1002/dvdy.70220.
 
 1. [Embryonic gliogenic progenitors retain glial fate despite extensive splicing remodeling after PTBP1 loss](https://www.frontiersin.org/journals/molecular-neuroscience/articles/10.3389/fnmol.2026.1999861/full)<br>
 David Nikom, **Naoto Kubota**, Sreenidhi Surineni, Ayden Arient, Keon Khosravi, Sika Zheng.<br>
