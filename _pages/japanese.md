@@ -1,5 +1,7 @@
 ---
 title: "プロフィール"
+lang: ja
+last_modified_at: 2026-07-31
 layout: single
 author_profile: True
 read_time: False

@@ -1,5 +1,7 @@
 ---
 title: "Column"
+lang: ja
+last_modified_at: 2023-01-03
 layout: single
 author_profile: True
 read_time: False

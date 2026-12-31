@@ -1,5 +1,6 @@
 ---
 title: "Hi, I'm Naoto Kubota"
+last_modified_at: 2026-09-25
 layout: home
 author_profile: true
 classes: wide

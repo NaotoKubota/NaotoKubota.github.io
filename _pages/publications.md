@@ -1,5 +1,6 @@
 ---
 title: "Publications"
+last_modified_at: 2026-12-31
 layout: single
 author_profile: True
 read_time: False

@@ -22,5 +22,10 @@ layout: default
       <h1 id="page-title" class="page__title">{{ page.title }}</h1>
     {% endunless %}
     {{ content }}
+    {% if page.last_modified_at or page.date %}
+      <footer class="page__meta">
+        {% include page__date.html %}
+      </footer>
+    {% endif %}
   </div>
 </div>

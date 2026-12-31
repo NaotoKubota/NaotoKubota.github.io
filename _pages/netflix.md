@@ -1,5 +1,7 @@
 ---
 title: "My favorite Netflix series"
+lang: ja
+last_modified_at: 2025-03-09
 layout: single
 author_profile: True
 read_time: False

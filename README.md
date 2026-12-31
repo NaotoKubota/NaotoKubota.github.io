@@ -2,6 +2,10 @@
 
 Visit <https://naotokubota.github.io/> !
 
+When you edit a page, set `last_modified_at: YYYY-MM-DD` in its front matter.
+Posts use their publication date until you set `last_modified_at`.
+Add `lang: ja` for a Japanese date label and format.
+
 Easy local server for development:
 
 ```bash

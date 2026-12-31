@@ -1,5 +1,7 @@
 ---
 title: "My new homepage"
+lang: ja
+last_modified_at: 2023-01-12
 layout : "single"
 ---
 
